@@ -1,0 +1,7 @@
+{
+  "framework": "nextjs",
+  "outputDirectory": ".next",
+  "env": {
+    "BACKEND_URL": "https://passport-scanner-production.up.railway.app"
+  }
+}
